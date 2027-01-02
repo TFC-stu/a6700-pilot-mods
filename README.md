@@ -7,6 +7,10 @@ Two community builds on top of Himpq/Pilot, all hardware-verified on Sony ILCE-6
 
 ---
 
+## 🎬 `video_modes-v42/` —— v0.3.x 合体（最新，取代 v41）
+
+官方 v0.3.x 全部新功能（3K Bin OG、HS4K 25-30p、col7 混合 120p）+ 我们的定制层 + 30p 4:2:2 拉回防护。已知问题（预设召回跨格式时帧率归 24/25）记录在 `video_modes-v42/README.md`。
+
 ## 🎬 `video_modes-v41/` — 2K 120p × v0.2.0 新功能共存版
 
 **官方 v0.2.0 的全部新功能 + 2K OpenGate 24-120p 全开**，两者共存：
@@ -49,6 +53,10 @@ build.cmd        :: 产出 pilot_canvas.so
 ```
 
 把 `.so` 拷进 SD 卡 `/pilot/` 并在 `modules.json` 启用即可。
+
+## 📦 `artifacts/` —— 编译成品
+
+`pilot_video_modes.so`（v42）与 `pilot_canvas.so`（两全版）+ SHA256SUMS。
 
 ## 📷 真机验证清单（全部通过）
 

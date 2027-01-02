@@ -66,13 +66,13 @@ PILOT_MODULE_META("video_modes", "0.3.0", "pm_hub=1,wake_guard,pb_lock,cp3k_flus
 
 static const char *const kModeNames[VMODE_COUNT] = {
     "Stock",
-    "2K OpenGate (24-120p)",
-    "6K 420 (24/50p)",
-    "1080p (6K OS)",
-    "4K OpenGate (24-50p)",
-    "6K OpenGate (24p/25p)",
-    "3K OpenGate (24-50p)",
-    "3K Bin OG (25-60p)"
+    "2K OpenGate(24-120p)",
+    "6K 420(24/50p)",
+    "1080p(6K OS)",
+    "4K OpenGate(24-50p)",
+    "6K OpenGate(24p/25p)",
+    "3K OpenGate(24-50p)",
+    "3K Bin OG(25-60p)"
 };
 
 /* --- Shared hardware bases --- */
@@ -343,12 +343,12 @@ static int save_config_mode(const PilotApi *api, int mode) {
 
 static const char *const kModeNamesDe[VMODE_COUNT] = {
     "Standard",
-    "2K OpenGate (24-120p)",
-    "6K 420 (24/50p)",
-    "1080p (6K OS)",
-    "4K OpenGate (24-50p)",
-    "6K OpenGate (24p/25p)",
-    "3K OpenGate (24-50p)",
+    "2K OpenGate(24-120p)",
+    "6K 420(24/50p)",
+    "1080p(6K OS)",
+    "4K OpenGate(24-50p)",
+    "6K OpenGate(24p/25p)",
+    "3K OpenGate(24-50p)",
 };
 
 /* Keep fallback banners ASCII and preserve existing messages for other languages. */
@@ -4382,7 +4382,7 @@ static void update_format_labels(int mode) {
     if (native_fmt_ext_active())
         mode = VMODE_STOCK;
     if (mode == VMODE_6K) {
-        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 6K 420 (24/50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 6K 420(24/50p)");
         (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, 0);
         (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  0);
@@ -4391,36 +4391,36 @@ static void update_format_labels(int mode) {
         (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, 0);
         (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, 0);
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  "AVC 2K (24-120p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, "AVC-I 2K (24-60p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  "AVC 2K(24-120p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, "AVC-I 2K(24-60p)");
     } else if (mode == VMODE_1080OS) {
         (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, 0);
         (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, 0);
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  "AVC 6KOS (24-120p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, "AVC-I 6KOS (24-60p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  "AVC 6KOS(24-120p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, "AVC-I 6KOS(24-60p)");
     } else if (mode == VMODE_OG4K) {
-        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 4K (24-50p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 4K (24-50p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 4K (24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 4K(24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 4K(24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 4K(24-50p)");
         (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, 0);
     } else if (mode == VMODE_OG3K) {
-        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 3K (24-50p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 3K (24-50p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 3K (24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 3K(24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 3K(24-50p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 3K(24-50p)");
         (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, 0);
     } else if (mode == VMODE_OG3K_BIN) {
         (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, 0);
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 3K Bin (25-60p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 3K Bin (25-60p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 3K Bin(25-60p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 3K Bin(25-60p)");
         (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, 0);
     } else if (mode == VMODE_OG57K) {
-        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 6K (24p/25p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 6K (24p/25p)");
-        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 6K (24p/25p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_HS_4K, "HEVC 6K(24p/25p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_S_4K,  "AVC 6K(24p/25p)");
+        (void)pilot_ui_set_rid_override(RID_XAVC_SI_4K, "AVC-I 6K(24p/25p)");
         (void)pilot_ui_set_rid_override(RID_XAVC_S_HD,  0);
         (void)pilot_ui_set_rid_override(RID_XAVC_SI_HD, 0);
     } else {
@@ -5269,33 +5269,33 @@ static const u8 kModeDisplayOrder[VMODE_COUNT] = {
 };
 static const char *const kModeNamesDisplay[VMODE_COUNT] = {
     "Stock",
-    "6K 420 (24/50p)",
-    "6K OpenGate (24p/25p)",
-    "4K OpenGate (24-50p)",
-    "3K OpenGate (24-50p)",
-    "3K Bin OG (25-60p)",
-    "2K OpenGate (24-120p)",
-    "1080p (6K OS)"
+    "6K 420(24/50p)",
+    "6K OpenGate(24p/25p)",
+    "4K OpenGate(24-50p)",
+    "3K OpenGate(24-50p)",
+    "3K Bin OG(25-60p)",
+    "2K OpenGate(24-120p)",
+    "1080p(6K OS)"
 };
 static const char *const kModeNamesZhDisplay[VMODE_COUNT] = {
     "原厂模式",
-    "6K 420 (24/50p)",
-    "6K OpenGate (24p/25p)",
-    "4K OpenGate (24-50p)",
-    "3K OpenGate (24-50p)",
-    "3K Bin OG (25-60p)",
-    "2K OpenGate (24-120p)",
-    "1080p (6K OS)"
+    "6K 420(24/50p)",
+    "6K OpenGate(24p/25p)",
+    "4K OpenGate(24-50p)",
+    "3K OpenGate(24-50p)",
+    "3K Bin OG(25-60p)",
+    "2K OpenGate(24-120p)",
+    "1080p(6K OS)"
 };
 static const char *const kModeNamesDeDisplay[VMODE_COUNT] = {
     "Standard",
-    "6K 420 (24/50p)",
-    "6K OpenGate (24p/25p)",
-    "4K OpenGate (24-50p)",
-    "3K OpenGate (24-50p)",
-    "3K Bin OG (25-60p)",
-    "2K OpenGate (24-120p)",
-    "1080p (6K OS)"
+    "6K 420(24/50p)",
+    "6K OpenGate(24p/25p)",
+    "4K OpenGate(24-50p)",
+    "3K OpenGate(24-50p)",
+    "3K Bin OG(25-60p)",
+    "2K OpenGate(24-120p)",
+    "1080p(6K OS)"
 };
 static int vmode_to_disp(int mode) {
     for (int i = 0; i < VMODE_COUNT; ++i)
@@ -5634,13 +5634,13 @@ static PilotUiOption g_vmode_options[] = {
 
 static const char *const kModeNamesZh[VMODE_COUNT] = {
     "原厂模式",
-    "2K OpenGate (24-120p)",
-    "6K 420 (24/50p)",
-    "1080p (6K OS)",
-    "4K OpenGate (24-50p)",
-    "6K OpenGate (24p/25p)",
-    "3K OpenGate (24-50p)",
-    "3K Bin OG (25-60p)",
+    "2K OpenGate(24-120p)",
+    "6K 420(24/50p)",
+    "1080p(6K OS)",
+    "4K OpenGate(24-50p)",
+    "6K OpenGate(24p/25p)",
+    "3K OpenGate(24-50p)",
+    "3K Bin OG(25-60p)",
 };
 static const char *const kNrChoicesZh[] = {"原厂", "关闭"};
 static const char *const kNativeMenuChoicesZh[] = {"关闭", "开启"};
